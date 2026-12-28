@@ -1,8 +1,8 @@
 // Builds the static pages: node build.mjs. Edit the text here, run it, commit the result.
 // To show an email link on the site, set CONTACT_EMAIL before running it.
 import fs from "node:fs";
-const S = "https://theosux.github.io", UPDATED = "2026-12-29", MAIL = process.env.CONTACT_EMAIL || "";
-const GH = "https://github.com/Theosux", LI = "https://www.linkedin.com/in/teodor-cotovanu/", IG = "https://www.instagram.com/teosux/";
+const S = "https://teodorcotovanu.github.io", UPDATED = "2026-12-29", MAIL = process.env.CONTACT_EMAIL || "";
+const GH = "https://github.com/TeodorCotovanu", LI = "https://www.linkedin.com/in/teodor-cotovanu/", IG = "https://www.instagram.com/teosux/";
 const PRESS = "https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046";
 const a = (t, h) => `<a href="${h}">${t}</a>`;
 const mail = MAIL ? a("Email", "mailto:" + MAIL) : "";
@@ -168,7 +168,7 @@ ${projects.map((p) => `<li>${a(p.name, "/#" + p.id)}: ${p.text}</li>`).join("\n"
 <p>My full name is Teodor-Cristian Coțovanu, also written Cotovanu Teodor. These are my official profiles.</p>
 <dl>
 <dt>LinkedIn</dt><dd>${a("in/teodor-cotovanu", LI)}</dd>
-<dt>GitHub</dt><dd>${a("Theosux", GH)}</dd>
+<dt>GitHub</dt><dd>${a("TeodorCotovanu", GH)}</dd>
 <dt>Instagram</dt><dd>${a("@teosux", IG)}</dd>${MAIL ? `\n<dt>Email</dt><dd>${a(MAIL, "mailto:" + MAIL)}</dd>` : ""}
 </dl>
 </div>` });

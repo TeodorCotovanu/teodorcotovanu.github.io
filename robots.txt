@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://theosux.github.io/sitemap.xml
+Sitemap: https://teodorcotovanu.github.io/sitemap.xml
