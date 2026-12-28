@@ -22,13 +22,13 @@ const projects = [
     more: "Written and built by a team of high-school editors.", stack: "Next.js, React", links: [["Read it", "https://projet-en-francais.vercel.app"], ["Code", GH + "/projet-en-francais"]] },
 ];
 const contests = [
-  { rank: "1st", c: "g", name: "12th CASSINI Hackathon Romania", when: "November 2026", result: "1st of 19 teams, €2,000, and a place in the European final", text: "EU Space for Peace and Resilience, run for the EU space agency (EUSPA). We won with Phage.", links: [["Press", PRESS], ["Phage", "https://phage.space"]] },
-  { rank: "2nd", c: "s", name: "Cloudflight Coding Contest, Data/AI", when: "October 2026", result: "2nd in Cluj, 5th in Romania, 11th in the world", text: "An AI autopilot plus a game bot that taught itself to play, AlphaZero-style.", links: [["Code", GH + "/ccc-ai-engineer-data-ai"]] },
-  { rank: "3rd", c: "b", name: "Cloudflight Coding Contest, Classic", when: "October 2026", result: "3rd in Cluj, 3rd in Romania, 9th in the world", text: "Powered by the AI contest workflow I built.", links: [["Code", GH + "/ccc-ai-engineer-classic"]] },
-  { rank: "Finalist", c: "", name: "HACKSTAGE", when: "December 2026", result: "Finalist, top 21", text: "Beach, Please! Rewind turns festival-goers' own clips into personal films, backed by a simulation of 133,000 fans.", links: [["Demo", "https://bp-rewind.vercel.app"]] },
-  { rank: "2026", c: "", name: "NASA Space Apps Challenge", when: "November 2026", result: "Built burnrate", text: "Traces every NASA microgravity flame test to its source: 24 investigations and 2,001 tests in one place.", links: [["Website", "https://burnrate.website"], ["Code", "https://github.com/d0br1n/flame-in-freefall"]] },
-  { rank: "2026", c: "", name: "BANK/RUPT fintech hackathon", when: "November 2026", result: "Built SteadyPlan", text: "Instalment plans for dental clinics, with an AI agent that is never allowed to make up a number.", links: [] },
-  { rank: "2025", c: "", name: "Craiova Hackathon", when: "October 2025", result: "Built SmoothAIOperator", text: "An AI control room for CNC factories that writes G-code and predicts when machine parts will fail.", links: [["Code", GH + "/frontend-for-hackathon"]] },
+  { name: "12th CASSINI Hackathon Romania", when: "November 2026", result: "1st of 19 teams, €2,000, and a place in the European final", text: "EU Space for Peace and Resilience, run for the EU space agency (EUSPA). We won with Phage.", links: [["Press", PRESS], ["Phage", "https://phage.space"]] },
+  { name: "Cloudflight Coding Contest, Data/AI", when: "October 2026", result: "2nd in Cluj, 5th in Romania, 11th in the world", text: "An AI autopilot plus a game bot that taught itself to play, AlphaZero-style.", links: [["Code", GH + "/ccc-ai-engineer-data-ai"]] },
+  { name: "Cloudflight Coding Contest, Classic", when: "October 2026", result: "3rd in Cluj, 3rd in Romania, 9th in the world", text: "Powered by the AI contest workflow I built.", links: [["Code", GH + "/ccc-ai-engineer-classic"]] },
+  { name: "HACKSTAGE", when: "December 2026", result: "Finalist, top 21", text: "Beach, Please! Rewind turns festival-goers' own clips into personal films, backed by a simulation of 133,000 fans.", links: [["Demo", "https://bp-rewind.vercel.app"]] },
+  { name: "NASA Space Apps Challenge", when: "November 2026", result: "Built burnrate", text: "Traces every NASA microgravity flame test to its source: 24 investigations and 2,001 tests in one place.", links: [["Website", "https://burnrate.website"], ["Code", "https://github.com/d0br1n/flame-in-freefall"]] },
+  { name: "BANK/RUPT fintech hackathon", when: "November 2026", result: "Built SteadyPlan", text: "Instalment plans for dental clinics, with an AI agent that is never allowed to make up a number.", links: [] },
+  { name: "Craiova Hackathon", when: "October 2025", result: "Built SmoothAIOperator", text: "An AI control room for CNC factories that writes G-code and predicts when machine parts will fail.", links: [["Code", GH + "/frontend-for-hackathon"]] },
 ];
 
 const bio = "Teodor Cotovanu is a software and AI engineer from Romania, studying Computer Science at Babeș-Bolyai University in Cluj-Napoca. Winner of the 12th CASSINI Hackathon Romania with Phage, 9th in the world at the Cloudflight Coding Contest, and co-founder and CTO of Resto.";
@@ -44,7 +44,7 @@ const person = {
   knowsLanguage: ["ro", "en"], sameAs: [GH, LI, IG],
 };
 
-const page = ({ path, title, desc, type = "WebPage", body, extra = [], index = true }) => {
+const page = ({ path, title, desc, type = "WebPage", body, head = "", home = false, extra = [], index = true }) => {
   const url = S + path;
   const ld = { "@context": "https://schema.org", "@graph": [
     { "@type": "WebSite", "@id": S + "/#website", url: S + "/", name: "Teodor Cotovanu", inLanguage: "en", publisher: { "@id": S + "/#person" } },
@@ -60,10 +60,9 @@ const page = ({ path, title, desc, type = "WebPage", body, extra = [], index = t
 <meta name="description" content="${desc}">
 <meta name="author" content="Teodor Cotovanu">
 <meta name="robots" content="${index ? "index, follow, max-image-preview:large" : "noindex"}">
-${index ? `<link rel="canonical" href="${url}">\n` : ""}<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1c1521" media="(prefers-color-scheme: dark)">
+${index ? `<link rel="canonical" href="${url}">\n` : ""}<meta name="theme-color" content="#0f3b2e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/sg-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/mona-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <meta property="og:type" content="${type === "ProfilePage" ? "profile" : "website"}">
 <meta property="og:site_name" content="Teodor Cotovanu">
@@ -79,40 +78,41 @@ ${index ? `<link rel="canonical" href="${url}">\n` : ""}<meta name="theme-color"
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top"><a href="/">Teodor Cotovanu</a><nav aria-label="Main">${nav}</nav></header>
-<main id="main" class="wrap">
+<div class="field${home ? " home" : ""}">
+<header class="top"><a href="/">Teodor Cotovanu</a><nav aria-label="Main">${nav}</nav></header>
+${head}
+</div>
+<main id="main"${home ? ' class="home-main"' : ""}>
 ${body}
 </main>
-<footer><div class="wrap"><p>Teodor Cotovanu, Cluj-Napoca, Romania</p><p class="links"><a rel="me" href="${GH}">GitHub</a><a rel="me" href="${LI}">LinkedIn</a><a rel="me" href="${IG}">Instagram</a>${mail}</p></div></footer>
-</body>
+<footer><p>Teodor Cotovanu, Cluj-Napoca, Romania</p><p class="links"><a rel="me" href="${GH}">GitHub</a><a rel="me" href="${LI}">LinkedIn</a><a rel="me" href="${IG}">Instagram</a>${mail}</p></footer>
+${home ? '<script src="/name.js" type="module"></script>\n' : ""}</body>
 </html>
 `;
 };
 const links = (l) => (l.length ? `<p class="links">${l.map(([t, h]) => a(t, h)).join("")}</p>` : "");
 
-const home = page({ path: "/", title: "Teodor Cotovanu | Software and AI engineer", type: "ProfilePage",
+const letters = (w) => `<span class="w">${[...w].map((l) => `<span class="l">${l}</span>`).join("")}</span>`;
+const home = page({ path: "/", home: true, title: "Teodor Cotovanu | Software and AI engineer", type: "ProfilePage",
   desc: "Teodor Cotovanu, software and AI engineer in Cluj-Napoca, Romania. CASSINI Hackathon winner, 9th in the world at the Cloudflight Coding Contest.",
   extra: [{ "@type": "ItemList", name: "Projects by Teodor Cotovanu", itemListElement: projects.map((p, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", name: p.name, description: p.text, url: `${S}/#${p.id}`, sameAs: p.links[0][1], dateCreated: p.year, contributor: { "@id": S + "/#person" } } })) }],
-  body: `<div class="hero">
-<h1>Teodor Cotovanu</h1>
-<p class="lede">I build AI products and win hackathons with them. Software and AI engineer in Cluj-Napoca, Romania.</p>
-<p class="links">${a("GitHub", GH)}${a("LinkedIn", LI)}${a("CV", "/cv/")}${mail}</p>
-<figure class="frame"><img src="/engine.webp" srcset="/engine-960.webp 960w, /engine.webp 1920w" sizes="(max-width: 70rem) 95vw, 66rem" width="1920" height="1080" fetchpriority="high" alt="Cartoon village lane at sunset: a man in a top hat, a sheep, a duck and a rooster stare as a huge explosion rises behind them"><figcaption>A frame from my ${a("animation engine", "#animation-framework")}. Every pixel is drawn by code.</figcaption></figure>
-</div>
-<section id="projects"><h2>Projects</h2><div class="projects">
-${projects.map((p) => `<article id="${p.id}"><h3>${p.name}</h3><p>${p.text} ${p.more}</p><p class="stack">${p.stack}</p>${links(p.links)}</article>`).join("\n")}
-</div></section>
-<section id="contests"><h2>Contests and hackathons</h2><ol class="contests">
-${contests.map((c) => `<li><span class="rank ${c.c ? "big " + c.c : ""}" aria-hidden="true">${c.rank}</span><div><h3>${c.name}</h3><p><span class="result">${c.result}.</span> <span class="soft">${c.when}</span></p><p>${c.text}</p>${links(c.links)}</div></li>`).join("\n")}
-</ol></section>` });
+  head: `<div class="intro">
+<h1 class="name" aria-label="Teodor Cotovanu"><span aria-hidden="true">${letters("Teodor")}${letters("Cotovanu")}</span></h1>
+<div class="say"><div><p>I build AI products and win hackathons with them.</p><p class="study">Computer Science student, year 2, at Babeș-Bolyai University in Cluj-Napoca, Romania.</p></div>
+<p class="links">${a("GitHub", GH)}${a("LinkedIn", LI)}${a("CV", "/cv/")}${mail}</p></div>
+</div>`,
+  body: `<section id="projects"><h2>Projects</h2>
+${projects.map((p) => `<article class="row" id="${p.id}"><h3>${a(p.name, p.links[0][1])}</h3><div><p>${p.text} ${p.more}</p><p class="stack">${p.stack}</p>${links(p.links)}</div></article>`).join("\n")}
+</section>
+<section id="contests" class="contests"><h2>Contests and hackathons</h2><ul>
+${contests.map((c) => `<li><h3>${c.name}</h3><p>${c.result}, ${c.when}. ${c.text}</p>${links(c.links)}</li>`).join("\n")}
+</ul></section>` });
 
 const about = page({ path: "/about/", title: "About Teodor Cotovanu", type: "ProfilePage",
   desc: "About Teodor Cotovanu (Teodor-Cristian Coțovanu): software and AI engineer, Computer Science student at Babeș-Bolyai University, CASSINI Hackathon winner.",
   extra: [{ "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Teodor Cotovanu", item: S + "/" }, { "@type": "ListItem", position: 2, name: "About", item: S + "/about/" }] }],
-  body: `<div class="prose hero">
-<h1>About Teodor Cotovanu</h1>
-<p class="lede">${bio}</p>
-
+  head: `<div class="page"><h1>About Teodor Cotovanu</h1><p>${bio}</p></div>`,
+  body: `<div class="prose">
 <h2 id="now">What I do</h2>
 <p>I take products from an empty folder to a live site: database, backend, interface, pitch. AI agents are my main tool, and I build the workflows that make them fast and reliable.</p>
 <p>In the last three months of 2026 my teams won the Romanian edition of a European space hackathon, placed 9th and 11th in the world on the same day, and reached the HACKSTAGE final.</p>
@@ -174,17 +174,13 @@ ${projects.map((p) => `<li>${a(p.name, "/#" + p.id)}: ${p.text}</li>`).join("\n"
 </div>` });
 
 const cv = page({ path: "/cv/", title: "CV | Teodor Cotovanu", desc: "CV of Teodor Cotovanu, software and AI engineer: experience, projects, awards, education and skills. Download as PDF.",
-  body: `<div class="prose hero">
-<h1>CV</h1>
-<p class="lede">${bio}</p>
-<p class="links">${a("Download the PDF", "/Teodor-Cotovanu-CV.pdf")}${a("Full profile", "/about/")}</p>
-</div>
-<figure class="frame"><a href="/Teodor-Cotovanu-CV.pdf"><img src="/cv.webp" width="1240" height="1754" alt="One-page CV of Teodor Cotovanu. The same content is on the About page."></a></figure>` });
+  head: `<div class="page"><h1>CV</h1><p>${bio}</p><p class="links">${a("Download the PDF", "/Teodor-Cotovanu-CV.pdf")}${a("Full profile", "/about/")}</p></div>`,
+  body: `<figure class="sheet"><a href="/Teodor-Cotovanu-CV.pdf"><img src="/cv.webp" width="1240" height="1754" alt="One-page CV of Teodor Cotovanu. The same content is on the About page."></a></figure>` });
 
-const nf = page({ path: "/404.html", index: false, title: "Page not found | Teodor Cotovanu", desc: "This page does not exist.", body: `<div class="prose hero"><h1>Page not found</h1><p class="lede">This address does not exist. ${a("Go to the home page", "/")}.</p></div>` });
+const nf = page({ path: "/404.html", index: false, title: "Page not found | Teodor Cotovanu", desc: "This page does not exist.", head: `<div class="page"><h1>Page not found</h1><p>This address does not exist. ${a("Go to the home page", "/")}.</p></div>`, body: "" });
 
 for (const d of ["about", "cv"]) fs.mkdirSync(d, { recursive: true });
 fs.writeFileSync("index.html", home); fs.writeFileSync("about/index.html", about); fs.writeFileSync("cv/index.html", cv); fs.writeFileSync("404.html", nf);
 fs.writeFileSync("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${S}/sitemap.xml\n`);
 fs.writeFileSync("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["/", "/about/", "/cv/"].map((p) => `<url><loc>${S}${p}</loc><lastmod>${UPDATED}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-fs.writeFileSync("favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="3" y="3" width="58" height="58" rx="9" fill="#f7c948" stroke="#2b1d30" stroke-width="6"/><path d="M17 19h30v8H36v20h-8V27H17z" fill="#2b1d30"/></svg>\n`);
+fs.writeFileSync("favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="3" y="3" width="58" height="58" rx="9" fill="#0f3b2e"/><path d="M17 19h30v8H36v20h-8V27H17z" fill="#f7c9d9"/></svg>\n`);

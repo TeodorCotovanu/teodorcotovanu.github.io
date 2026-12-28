@@ -8,10 +8,9 @@
 <meta name="author" content="Teodor Cotovanu">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://theosux.github.io/">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1c1521" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0f3b2e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/sg-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/mona-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Teodor Cotovanu">
@@ -27,32 +26,34 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap top"><a href="/">Teodor Cotovanu</a><nav aria-label="Main"><a href="/#projects">Projects</a><a href="/#contests">Contests</a><a href="/about/">About</a><a href="/cv/">CV</a></nav></header>
-<main id="main" class="wrap">
-<div class="hero">
-<h1>Teodor Cotovanu</h1>
-<p class="lede">I build AI products and win hackathons with them. Software and AI engineer in Cluj-Napoca, Romania.</p>
-<p class="links"><a href="https://github.com/Theosux">GitHub</a><a href="https://www.linkedin.com/in/teodor-cotovanu/">LinkedIn</a><a href="/cv/">CV</a></p>
-<figure class="frame"><img src="/engine.webp" srcset="/engine-960.webp 960w, /engine.webp 1920w" sizes="(max-width: 70rem) 95vw, 66rem" width="1920" height="1080" fetchpriority="high" alt="Cartoon village lane at sunset: a man in a top hat, a sheep, a duck and a rooster stare as a huge explosion rises behind them"><figcaption>A frame from my <a href="#animation-framework">animation engine</a>. Every pixel is drawn by code.</figcaption></figure>
+<div class="field home">
+<header class="top"><a href="/">Teodor Cotovanu</a><nav aria-label="Main"><a href="/#projects">Projects</a><a href="/#contests">Contests</a><a href="/about/">About</a><a href="/cv/">CV</a></nav></header>
+<div class="intro">
+<h1 class="name" aria-label="Teodor Cotovanu"><span aria-hidden="true"><span class="w"><span class="l">T</span><span class="l">e</span><span class="l">o</span><span class="l">d</span><span class="l">o</span><span class="l">r</span></span><span class="w"><span class="l">C</span><span class="l">o</span><span class="l">t</span><span class="l">o</span><span class="l">v</span><span class="l">a</span><span class="l">n</span><span class="l">u</span></span></span></h1>
+<div class="say"><div><p>I build AI products and win hackathons with them.</p><p class="study">Computer Science student, year 2, at Babeș-Bolyai University in Cluj-Napoca, Romania.</p></div>
+<p class="links"><a href="https://github.com/Theosux">GitHub</a><a href="https://www.linkedin.com/in/teodor-cotovanu/">LinkedIn</a><a href="/cv/">CV</a></p></div>
 </div>
-<section id="projects"><h2>Projects</h2><div class="projects">
-<article id="phage"><h3>Phage</h3><p>A smoke detector for GPS. Phage warns telecom sites, power substations and ports when their satellite signal is jammed or faked. It flagged 19 of 20 interference cases recorded at Jammertest 2025 in Norway, with a median first alarm of 6 seconds.</p><p class="stack">Python, C, SystemVerilog, Lean</p><p class="links"><a href="https://phage.space">Website</a><a href="https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046">Press</a></p></article>
-<article id="resto"><h3>Resto</h3><p>Live restaurant availability, straight from the till. Diners see which places have free tables right now. I co-founded it and built the product as CTO: apps, real-time server, POS integrations and an MCP server for AI assistants.</p><p class="stack">React, TypeScript, Supabase, Bun, WebSockets, Fly.io</p><p class="links"><a href="https://restonow.app">Website</a></p></article>
-<article id="contest-workflow"><h3>Cloudflight AI contest workflow</h3><p>AI agents that compete. They download, solve, check and submit each contest level. Five levels in about 9 minutes, and 9th place in the world.</p><p class="stack">Claude Code, Python, OR-Tools, multi-agent orchestration</p><p class="links"><a href="https://github.com/Theosux/ccc-ai-engineer-classic">Code</a></p></article>
-<article id="animation-framework"><h3>Animation Framework</h3><p>A cartoon engine written entirely in code. 2D characters, 3D worlds, zero AI video. Custom ink, lens blur and lighting shaders, procedural textures and synthesised sound. It has rendered six full animated films.</p><p class="stack">TypeScript, three.js, GLSL, Remotion, Python</p><p class="links"><a href="https://github.com/Theosux/animation-framework">Code</a></p></article>
-<article id="shipit"><h3>ShipIt</h3><p>Turns a week of Reddit complaints into scored business ideas, with a plan to win the first customer. Works in English and Romanian. Built with Iustin Epanu.</p><p class="stack">Next.js, TypeScript, GPT-4o-mini, Zod</p><p class="links"><a href="https://github.com/Theosux/ShipIt">Code</a></p></article>
-<article id="le-mot-ecrit"><h3>Le mot écrit</h3><p>A French-language student magazine, online: culture, food, fashion, sport and technology. Written and built by a team of high-school editors.</p><p class="stack">Next.js, React</p><p class="links"><a href="https://projet-en-francais.vercel.app">Read it</a><a href="https://github.com/Theosux/projet-en-francais">Code</a></p></article>
-</div></section>
-<section id="contests"><h2>Contests and hackathons</h2><ol class="contests">
-<li><span class="rank big g" aria-hidden="true">1st</span><div><h3>12th CASSINI Hackathon Romania</h3><p><span class="result">1st of 19 teams, €2,000, and a place in the European final.</span> <span class="soft">November 2026</span></p><p>EU Space for Peace and Resilience, run for the EU space agency (EUSPA). We won with Phage.</p><p class="links"><a href="https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046">Press</a><a href="https://phage.space">Phage</a></p></div></li>
-<li><span class="rank big s" aria-hidden="true">2nd</span><div><h3>Cloudflight Coding Contest, Data/AI</h3><p><span class="result">2nd in Cluj, 5th in Romania, 11th in the world.</span> <span class="soft">October 2026</span></p><p>An AI autopilot plus a game bot that taught itself to play, AlphaZero-style.</p><p class="links"><a href="https://github.com/Theosux/ccc-ai-engineer-data-ai">Code</a></p></div></li>
-<li><span class="rank big b" aria-hidden="true">3rd</span><div><h3>Cloudflight Coding Contest, Classic</h3><p><span class="result">3rd in Cluj, 3rd in Romania, 9th in the world.</span> <span class="soft">October 2026</span></p><p>Powered by the AI contest workflow I built.</p><p class="links"><a href="https://github.com/Theosux/ccc-ai-engineer-classic">Code</a></p></div></li>
-<li><span class="rank " aria-hidden="true">Finalist</span><div><h3>HACKSTAGE</h3><p><span class="result">Finalist, top 21.</span> <span class="soft">December 2026</span></p><p>Beach, Please! Rewind turns festival-goers' own clips into personal films, backed by a simulation of 133,000 fans.</p><p class="links"><a href="https://bp-rewind.vercel.app">Demo</a></p></div></li>
-<li><span class="rank " aria-hidden="true">2026</span><div><h3>NASA Space Apps Challenge</h3><p><span class="result">Built burnrate.</span> <span class="soft">November 2026</span></p><p>Traces every NASA microgravity flame test to its source: 24 investigations and 2,001 tests in one place.</p><p class="links"><a href="https://burnrate.website">Website</a><a href="https://github.com/d0br1n/flame-in-freefall">Code</a></p></div></li>
-<li><span class="rank " aria-hidden="true">2026</span><div><h3>BANK/RUPT fintech hackathon</h3><p><span class="result">Built SteadyPlan.</span> <span class="soft">November 2026</span></p><p>Instalment plans for dental clinics, with an AI agent that is never allowed to make up a number.</p></div></li>
-<li><span class="rank " aria-hidden="true">2025</span><div><h3>Craiova Hackathon</h3><p><span class="result">Built SmoothAIOperator.</span> <span class="soft">October 2025</span></p><p>An AI control room for CNC factories that writes G-code and predicts when machine parts will fail.</p><p class="links"><a href="https://github.com/Theosux/frontend-for-hackathon">Code</a></p></div></li>
-</ol></section>
+</div>
+<main id="main" class="home-main">
+<section id="projects"><h2>Projects</h2>
+<article class="row" id="phage"><h3><a href="https://phage.space">Phage</a></h3><div><p>A smoke detector for GPS. Phage warns telecom sites, power substations and ports when their satellite signal is jammed or faked. It flagged 19 of 20 interference cases recorded at Jammertest 2025 in Norway, with a median first alarm of 6 seconds.</p><p class="stack">Python, C, SystemVerilog, Lean</p><p class="links"><a href="https://phage.space">Website</a><a href="https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046">Press</a></p></div></article>
+<article class="row" id="resto"><h3><a href="https://restonow.app">Resto</a></h3><div><p>Live restaurant availability, straight from the till. Diners see which places have free tables right now. I co-founded it and built the product as CTO: apps, real-time server, POS integrations and an MCP server for AI assistants.</p><p class="stack">React, TypeScript, Supabase, Bun, WebSockets, Fly.io</p><p class="links"><a href="https://restonow.app">Website</a></p></div></article>
+<article class="row" id="contest-workflow"><h3><a href="https://github.com/Theosux/ccc-ai-engineer-classic">Cloudflight AI contest workflow</a></h3><div><p>AI agents that compete. They download, solve, check and submit each contest level. Five levels in about 9 minutes, and 9th place in the world.</p><p class="stack">Claude Code, Python, OR-Tools, multi-agent orchestration</p><p class="links"><a href="https://github.com/Theosux/ccc-ai-engineer-classic">Code</a></p></div></article>
+<article class="row" id="animation-framework"><h3><a href="https://github.com/Theosux/animation-framework">Animation Framework</a></h3><div><p>A cartoon engine written entirely in code. 2D characters, 3D worlds, zero AI video. Custom ink, lens blur and lighting shaders, procedural textures and synthesised sound. It has rendered six full animated films.</p><p class="stack">TypeScript, three.js, GLSL, Remotion, Python</p><p class="links"><a href="https://github.com/Theosux/animation-framework">Code</a></p></div></article>
+<article class="row" id="shipit"><h3><a href="https://github.com/Theosux/ShipIt">ShipIt</a></h3><div><p>Turns a week of Reddit complaints into scored business ideas, with a plan to win the first customer. Works in English and Romanian. Built with Iustin Epanu.</p><p class="stack">Next.js, TypeScript, GPT-4o-mini, Zod</p><p class="links"><a href="https://github.com/Theosux/ShipIt">Code</a></p></div></article>
+<article class="row" id="le-mot-ecrit"><h3><a href="https://projet-en-francais.vercel.app">Le mot écrit</a></h3><div><p>A French-language student magazine, online: culture, food, fashion, sport and technology. Written and built by a team of high-school editors.</p><p class="stack">Next.js, React</p><p class="links"><a href="https://projet-en-francais.vercel.app">Read it</a><a href="https://github.com/Theosux/projet-en-francais">Code</a></p></div></article>
+</section>
+<section id="contests" class="contests"><h2>Contests and hackathons</h2><ul>
+<li><h3>12th CASSINI Hackathon Romania</h3><p>1st of 19 teams, €2,000, and a place in the European final, November 2026. EU Space for Peace and Resilience, run for the EU space agency (EUSPA). We won with Phage.</p><p class="links"><a href="https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046">Press</a><a href="https://phage.space">Phage</a></p></li>
+<li><h3>Cloudflight Coding Contest, Data/AI</h3><p>2nd in Cluj, 5th in Romania, 11th in the world, October 2026. An AI autopilot plus a game bot that taught itself to play, AlphaZero-style.</p><p class="links"><a href="https://github.com/Theosux/ccc-ai-engineer-data-ai">Code</a></p></li>
+<li><h3>Cloudflight Coding Contest, Classic</h3><p>3rd in Cluj, 3rd in Romania, 9th in the world, October 2026. Powered by the AI contest workflow I built.</p><p class="links"><a href="https://github.com/Theosux/ccc-ai-engineer-classic">Code</a></p></li>
+<li><h3>HACKSTAGE</h3><p>Finalist, top 21, December 2026. Beach, Please! Rewind turns festival-goers' own clips into personal films, backed by a simulation of 133,000 fans.</p><p class="links"><a href="https://bp-rewind.vercel.app">Demo</a></p></li>
+<li><h3>NASA Space Apps Challenge</h3><p>Built burnrate, November 2026. Traces every NASA microgravity flame test to its source: 24 investigations and 2,001 tests in one place.</p><p class="links"><a href="https://burnrate.website">Website</a><a href="https://github.com/d0br1n/flame-in-freefall">Code</a></p></li>
+<li><h3>BANK/RUPT fintech hackathon</h3><p>Built SteadyPlan, November 2026. Instalment plans for dental clinics, with an AI agent that is never allowed to make up a number.</p></li>
+<li><h3>Craiova Hackathon</h3><p>Built SmoothAIOperator, October 2025. An AI control room for CNC factories that writes G-code and predicts when machine parts will fail.</p><p class="links"><a href="https://github.com/Theosux/frontend-for-hackathon">Code</a></p></li>
+</ul></section>
 </main>
-<footer><div class="wrap"><p>Teodor Cotovanu, Cluj-Napoca, Romania</p><p class="links"><a rel="me" href="https://github.com/Theosux">GitHub</a><a rel="me" href="https://www.linkedin.com/in/teodor-cotovanu/">LinkedIn</a><a rel="me" href="https://www.instagram.com/teosux/">Instagram</a></p></div></footer>
+<footer><p>Teodor Cotovanu, Cluj-Napoca, Romania</p><p class="links"><a rel="me" href="https://github.com/Theosux">GitHub</a><a rel="me" href="https://www.linkedin.com/in/teodor-cotovanu/">LinkedIn</a><a rel="me" href="https://www.instagram.com/teosux/">Instagram</a></p></footer>
+<script src="/name.js" type="module"></script>
 </body>
 </html>
