@@ -59,6 +59,7 @@ const page = ({ path, title, desc, type = "WebPage", body, head = "", home = fal
 <title>${title}</title>
 <meta name="description" content="${desc}">
 <meta name="author" content="Teodor Cotovanu">
+<meta name="google-site-verification" content="3q17SaipJztbYsi-hSlFa4y44qe9S_7gho5baEjRuNQ">
 <meta name="robots" content="${index ? "index, follow, max-image-preview:large" : "noindex"}">
 ${index ? `<link rel="canonical" href="${url}">\n` : ""}<meta name="theme-color" content="#0f3b2e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
