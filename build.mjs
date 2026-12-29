@@ -1,7 +1,7 @@
 // Builds the static pages: node build.mjs. Edit the text here, run it, commit the result.
 // To show an email link on the site, set CONTACT_EMAIL before running it.
 import fs from "node:fs";
-const S = "https://teodorcotovanu.github.io", UPDATED = "2026-12-29", MAIL = process.env.CONTACT_EMAIL || "";
+const S = "https://teodorcotovanu.github.io", UPDATED = "2026-12-29T01:55:53+02:00", MAIL = process.env.CONTACT_EMAIL || "";
 const GH = "https://github.com/TeodorCotovanu", LI = "https://www.linkedin.com/in/teodor-cotovanu/", IG = "https://www.instagram.com/teosux/";
 const PRESS = "https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046";
 const a = (t, h) => `<a href="${h}">${t}</a>`;
